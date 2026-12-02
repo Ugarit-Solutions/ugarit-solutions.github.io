@@ -1,0 +1,17 @@
+# Site settings for https://ugarit-solutions.github.io
+# Fill in the three company values below (exactly as on the commercial register).
+# Every page reads them from here, so this is the only place to change.
+
+title: Ugarit
+description: An AI marketing assistant for small businesses.
+
+company_name: "[Company legal name]"
+company_address: "[City], Egypt"
+contact_email: "[privacy contact email]"
+
+policy_updated: "2 December 2026"
+
+lang: en
+markdown: kramdown
+exclude:
+  - README.md
