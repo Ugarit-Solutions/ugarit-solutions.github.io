@@ -54,3 +54,27 @@ h2 { font-size: 1.25rem; margin-block: 2rem 0.5rem; }
   color: var(--muted);
   font-size: 0.95rem;
 }
+
+.draft {
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  text-align: center;
+  font-weight: 600;
+  background: light-dark(#fff4ce, #4a3b00);
+  color: light-dark(#4a3b00, #fff4ce);
+}
+
+.toc { padding-inline-start: 1.25rem; }
+
+.table-wrap { overflow-x: auto; }
+
+table { border-collapse: collapse; inline-size: 100%; font-size: 0.95rem; }
+
+th, td {
+  text-align: start;
+  vertical-align: top;
+  padding: 0.5rem 0.75rem;
+  border-block-end: 1px solid var(--line);
+}
+
+h2[id], h3[id] { scroll-margin-block-start: 1rem; }
