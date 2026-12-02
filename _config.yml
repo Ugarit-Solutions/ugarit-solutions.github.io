@@ -9,12 +9,12 @@ description: An AI marketing assistant for small businesses.
 website: https://ugarit-solutions.github.io
 
 # Legal operator (for example Palmyra's full registered name, once confirmed).
-operator_legal_name: "[Operator's full registered legal name]"
-operator_registered_address: "[Registered address], Egypt"
-operator_registration_number: "[Commercial register number]"
+operator_legal_name: "Palmyra"
+operator_registered_address: "Cairo, Egypt"
+operator_registration_number: "10530 07002 37021"
 
 # A dedicated privacy mailbox for Ugarit, for example privacy@<ugarit domain>.
-privacy_email: "[Ugarit privacy email]"
+privacy_email: "ugarit.support@gmail.com"
 
 policy_updated: "2 December 2026"
 
